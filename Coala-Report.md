@@ -21,7 +21,7 @@ Which file extensions did you enable linting, and which bears were used?
 Which file types are not supported?
 
 <file extensions from your first build which coala-quickstart ignored>
-
+nothing
 Which file types had errors? ...
 .js, .html
 ## Errors
